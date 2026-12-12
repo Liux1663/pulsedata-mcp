@@ -1,0 +1,96 @@
+# PulseData Open SDK & MCP Server (`pulsedata-mcp`)
+
+Zero-API-key **Python SDK**, **CLI**, and **Model Context Protocol (MCP) Server** for official US government security, financial, healthcare & compliance feeds:
+
+| Feed | Live Web Terminal | Zero-Key Tool / Method | Full Bulk CSV / Pro / SLA |
+| :--- | :--- | :--- | :--- |
+| **US CISA KEV + NVD + OSV CVEs** | [vulnpulse.asia](https://vulnpulse.asia) | `search_cves`, `get_cve` | [VulnPulse Pro ($19/mo)](https://vulnpulse.asia/pricing) |
+| **US SEC Form 4 & XBRL (10,338 stocks)** | [insider.vulnpulse.asia](https://insider.vulnpulse.asia) | `search_stocks`, `get_insider_trades` | [InsiderPulse Pro ($19/mo)](https://insider.vulnpulse.asia/pricing) |
+| **US FDA Drug/Food/Device Recalls (88k+)** | [RecallRadar](https://recallradar-pseo-saas.onrender.com) | `search_recalls`, `get_recall` | [RecallRadar Pro ($29/mo)](https://recallradar-pseo-saas.onrender.com/pricing) |
+| **US Federal Grants & NIH/SBIR** | [GrantPulse](https://rapidapi-6in1-gateway.onrender.com/grants/) | `search_grants` | [GrantPulse Pricing](https://rapidapi-6in1-gateway.onrender.com/grants/pricing) |
+| **US Treasury OFAC SDN Sanctions KYC** | [SanctionCheck](https://rapidapi-6in1-gateway.onrender.com/sanctions/) | `screen_sanctions` | [SanctionCheck Pricing](https://rapidapi-6in1-gateway.onrender.com/sanctions/pricing) |
+
+---
+
+## 1. 60-Second Python Quickstart
+
+```bash
+pip install git+https://github.com/Liux1663/pulsedata-mcp.git
+# (or via PyPI once released: pip install pulsedata-mcp)
+```
+
+```python
+from pulsedata import PulseDataClient
+
+with PulseDataClient() as client:
+    # 1. Inspect actively exploited CVE + ransomware status
+    cve = client.get_cve("CVE-2024-3094")
+    print(cve["severity"], cve["cvssScore"], cve["inCisaKev"])
+
+    # 2. Fetch SEC Form 4 cash insider buys & XBRL revenue/EPS
+    nvda = client.get_insider_trades("NVDA")
+    print(nvda["summary"], nvda["recentForm4Trades"][:2])
+
+    # 3. Download a free 10-row sample CSV for Excel/Pandas
+    csv_text = client.sample_csv("cisa")
+```
+
+Or directly from the terminal:
+
+```bash
+pulsedata cve CVE-2024-3094
+pulsedata insider NVDA
+pulsedata recall Salmonella
+pulsedata grants AI
+pulsedata sanctions Russia
+```
+
+---
+
+## 2. Claude Desktop / Cursor / Windsurf MCP Setup
+
+Give your AI coding or research assistant direct access to live CISA CVEs, SEC filings, FDA recalls, Federal Grants, and OFAC sanctions with **zero API key required** for starter queries:
+
+```json
+{
+  "mcpServers": {
+    "pulsedata": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/Liux1663/pulsedata-mcp", "pulsedata-mcp"]
+    }
+  }
+}
+```
+
+Or if installed locally via `pip install git+https://github.com/Liux1663/pulsedata-mcp.git`:
+
+```json
+{
+  "mcpServers": {
+    "pulsedata": {
+      "command": "pulsedata-mcp"
+    }
+  }
+}
+```
+
+### Exposed MCP Tools
+- `search_cisa_kev(query)` — search CISA KEV catalog by vendor, product or year
+- `lookup_cve(cve_id)` — get CVSS score, ransomware status, BOD 22-01 due date & OSV fixed versions
+- `lookup_sec_insider_trades(ticker)` — get latest Form 4 insider buys/sells & SEC XBRL revenue/EPS
+- `search_fda_recalls(query)` — search US FDA food, drug & medical device recalls
+- `lookup_fda_recall(recall_number)` — get lot/NDC codes, reason & distribution scope
+- `search_federal_grants(query)` — search open & forecasted Grants.gov opportunities
+- `screen_ofac_sanctions(query)` — screen entities against 19,635+ US Treasury OFAC SDN records
+
+---
+
+## 3. Need Full Historical Archives, Bulk CSVs, or Commercial SLA?
+
+- **Hosted 13,659-Row CSV Snapshot (One-Time, No Subscription)**: [Get Full Bundle ($79 once)](https://www.creem.io/product/prod_1MUwG2ighoB02LIPmw9ZQd)
+- **Production n8n Automation Vault (4 Zero-Scraper JSON Bots)**: [Get n8n Vault ($39 once)](https://www.creem.io/product/prod_NSdcURLOblF82z06rdLwE)
+- **High-Throughput Commercial REST APIs**: [RapidAPI PulseData Suite](https://rapidapi.com/%E5%88%98%E9%91%AB/api/b2b-ecommerce-sec-ai-data-intelligence-suite)
+- **Interactive API Docs & Postman Collections**:
+  - https://vulnpulse.asia/api-docs
+  - https://insider.vulnpulse.asia/api-docs
+  - https://recallradar-pseo-saas.onrender.com/api-docs
