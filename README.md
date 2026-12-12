@@ -88,6 +88,7 @@ Or if installed locally via `pip install git+https://github.com/Liux1663/pulseda
 ## 3. Need Full Historical Archives, Bulk CSVs, or Commercial SLA?
 
 - **Hosted 13,659-Row CSV Snapshot (One-Time, No Subscription)**: [Get Full Bundle ($79 once)](https://www.creem.io/product/prod_1MUwG2ighoB02LIPmw9ZQd)
+- **Daily Auto-Synced Feed Snapshot**: [DAILY_RADAR.md](./DAILY_RADAR.md) *(auto-updated daily via GitHub Actions)*
 - **Production n8n Automation Vault (4 Zero-Scraper JSON Bots)**: [Get n8n Vault ($39 once)](https://www.creem.io/product/prod_NSdcURLOblF82z06rdLwE)
 - **High-Throughput Commercial REST APIs**: [RapidAPI PulseData Suite](https://rapidapi.com/%E5%88%98%E9%91%AB/api/b2b-ecommerce-sec-ai-data-intelligence-suite)
 - **Interactive API Docs & Postman Collections**:
