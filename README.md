@@ -1,6 +1,8 @@
 # PulseData Open SDK & MCP Server (`pulsedata-mcp`)
 
-[![Glama MCP Server](https://glama.ai/mcp/servers/@Liux1663/pulsedata-mcp/badge)](https://glama.ai/mcp/servers/@Liux1663/pulsedata-mcp)
+[![Glama MCP Server](https://glama.ai/mcp/servers/Liux1663/pulsedata-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Liux1663/pulsedata-mcp)
+
+Try all 7 tools online or inspect quality metrics on the [Glama MCP Server Listing](https://glama.ai/mcp/servers/Liux1663/pulsedata-mcp) and [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 Zero-API-key **Python SDK**, **CLI**, and **Model Context Protocol (MCP) Server** for official US government security, financial, healthcare & compliance feeds:
 
