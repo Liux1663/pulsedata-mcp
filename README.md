@@ -1,5 +1,7 @@
 # PulseData Open SDK & MCP Server (`pulsedata-mcp`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/@Liux1663/pulsedata-mcp/badge)](https://glama.ai/mcp/servers/@Liux1663/pulsedata-mcp)
+
 Zero-API-key **Python SDK**, **CLI**, and **Model Context Protocol (MCP) Server** for official US government security, financial, healthcare & compliance feeds:
 
 | Feed | Live Web Terminal | Zero-Key Tool / Method | Full Bulk CSV / Pro / SLA |
