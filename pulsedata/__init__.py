@@ -2,5 +2,5 @@
 
 from pulsedata.client import ENDPOINTS, PulseDataClient, PulseDataError
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = ["ENDPOINTS", "PulseDataClient", "PulseDataError", "__version__"]
