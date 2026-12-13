@@ -5,6 +5,9 @@
 
 **Rated `A` on Glama (7 inspected tools)** — inspect capabilities or try all 7 tools online on the [Glama MCP Server Listing](https://glama.ai/mcp/servers/Liux1663/pulsedata-mcp) and [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
+> **Need a custom Python scraper, batch PDF/Invoice-to-Excel `.exe` tool, Shopify API automation, or production FastAPI pipeline?**
+> Direct fixed-price engineering by the author of `pulsedata-mcp` (`$95–$1,895`, full clean source ownership): **[Fixed Quote & Live Demos (`vulnpulse.asia/hire`)](https://vulnpulse.asia/hire)** · **[Order via Fiverr Escrow](https://www.fiverr.com/pulsedata_dev)**
+
 Zero-API-key **Python SDK**, **CLI**, and **Model Context Protocol (MCP) Server** for official US government security, financial, healthcare & compliance feeds:
 
 | Feed | Live Web Terminal | Zero-Key Tool / Method | Full Bulk CSV / Pro / SLA |
@@ -90,7 +93,20 @@ Or if installed locally via `pip install git+https://github.com/Liux1663/pulseda
 
 ---
 
-## 3. Need Full Historical Archives, Bulk CSVs, or Commercial SLA?
+## 3. Custom Engineering Services (Direct or Fiverr Escrow)
+
+Built and maintained directly by the author of `pulsedata-mcp` — fixed pricing, clean Git handoff, zero agency bloat:
+
+| Service | Fixed Price | Direct Quote / Fiverr Escrow |
+| :--- | :--- | :--- |
+| **Batch PDF Invoice / Customs-to-Excel Tool (`.exe` GUI) & Python Scrapers** | `$95–$495` | [Order on Fiverr Escrow](https://www.fiverr.com/pulsedata_dev/build-a-custom-python-scraper-or-batch-pdf-to-excel-extractor) · [Direct Quote](https://vulnpulse.asia/hire) |
+| **Shopify Admin API, Webhooks & Chargeback Evidence PDF Engines** | `$195–$1,195` | [Order on Fiverr Escrow](https://www.fiverr.com/pulsedata_dev/build-shopify-api-automations-webhooks-and-custom-backend-tools) · [Direct Quote](https://vulnpulse.asia/hire) |
+| **Production FastAPI Backends, REST APIs & Live Ops Dashboards** | `$295–$1,895` | [Order on Fiverr Escrow](https://www.fiverr.com/pulsedata_dev/build-a-production-python-fastapi-backend-rest-api-or-dashboard) · [Direct Quote](https://vulnpulse.asia/hire) |
+| **72-Hour Turnkey Compliance-in-a-Box (Private CISA + OFAC + FDA Pipelines)** | `$1,500–$2,900` | [Enterprise Spec](https://vulnpulse.asia/enterprise) · Email `support@vulnpulse.asia` |
+
+---
+
+## 4. Need Full Historical Archives, Bulk CSVs, or Commercial SLA?
 
 - **Hosted 13,659-Row CSV Snapshot (One-Time, No Subscription)**: [Card / Alipay via Creem ($79 once)](https://www.creem.io/product/prod_1MUwG2ighoB02LIPmw9ZQd) · [PayPal / Apple Pay via Gumroad ($79 once)](https://liuxia5.gumroad.com/l/vkfyp)
 - **Daily Auto-Synced Feed Snapshot**: [DAILY_RADAR.md](./DAILY_RADAR.md) *(auto-updated daily via GitHub Actions)*
