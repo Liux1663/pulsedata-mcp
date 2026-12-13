@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Liux1663/pulsedata-mcp",
+  "title": "PulseData Official Feeds MCP",
+  "description": "Zero-API-key MCP server for CISA KEV CVEs, SEC Form 4, FDA recalls, US Grants & OFAC sanctions.",
+  "repository": {
+    "url": "https://github.com/Liux1663/pulsedata-mcp",
+    "source": "github"
+  },
+  "version": "0.1.2",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "pulsedata-mcp",
+      "version": "0.1.2",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

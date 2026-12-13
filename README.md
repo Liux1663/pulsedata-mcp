@@ -101,3 +101,5 @@ Or if installed locally via `pip install git+https://github.com/Liux1663/pulseda
   - https://vulnpulse.asia/api-docs
   - https://insider.vulnpulse.asia/api-docs
   - https://recallradar-pseo-saas.onrender.com/api-docs
+
+<!-- mcp-name: io.github.Liux1663/pulsedata-mcp -->
