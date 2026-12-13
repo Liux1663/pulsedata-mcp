@@ -1,8 +1,9 @@
 # PulseData Open SDK & MCP Server (`pulsedata-mcp`)
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/Liux1663/pulsedata-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Liux1663/pulsedata-mcp)
+[![PyPI version](https://img.shields.io/pypi/v/pulsedata-mcp)](https://pypi.org/project/pulsedata-mcp/)
 
-Try all 7 tools online or inspect quality metrics on the [Glama MCP Server Listing](https://glama.ai/mcp/servers/Liux1663/pulsedata-mcp) and [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+**Rated `A` on Glama (7 inspected tools)** — inspect capabilities or try all 7 tools online on the [Glama MCP Server Listing](https://glama.ai/mcp/servers/Liux1663/pulsedata-mcp) and [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 Zero-API-key **Python SDK**, **CLI**, and **Model Context Protocol (MCP) Server** for official US government security, financial, healthcare & compliance feeds:
 
@@ -19,8 +20,8 @@ Zero-API-key **Python SDK**, **CLI**, and **Model Context Protocol (MCP) Server*
 ## 1. 60-Second Python Quickstart
 
 ```bash
-pip install git+https://github.com/Liux1663/pulsedata-mcp.git
-# (or via PyPI once released: pip install pulsedata-mcp)
+pip install pulsedata-mcp
+# (or from GitHub source: pip install git+https://github.com/Liux1663/pulsedata-mcp.git)
 ```
 
 ```python
@@ -91,9 +92,10 @@ Or if installed locally via `pip install git+https://github.com/Liux1663/pulseda
 
 ## 3. Need Full Historical Archives, Bulk CSVs, or Commercial SLA?
 
-- **Hosted 13,659-Row CSV Snapshot (One-Time, No Subscription)**: [Get Full Bundle ($79 once)](https://www.creem.io/product/prod_1MUwG2ighoB02LIPmw9ZQd)
+- **Hosted 13,659-Row CSV Snapshot (One-Time, No Subscription)**: [Card / Alipay via Creem ($79 once)](https://www.creem.io/product/prod_1MUwG2ighoB02LIPmw9ZQd) · [PayPal / Apple Pay via Gumroad ($79 once)](https://liuxia5.gumroad.com/l/vkfyp)
 - **Daily Auto-Synced Feed Snapshot**: [DAILY_RADAR.md](./DAILY_RADAR.md) *(auto-updated daily via GitHub Actions)*
-- **Production n8n Automation Vault (4 Zero-Scraper JSON Bots)**: [Get n8n Vault ($39 once)](https://www.creem.io/product/prod_NSdcURLOblF82z06rdLwE)
+- **Production n8n Automation Vault (4 Zero-Scraper JSON Bots)**: [Card / Alipay via Creem ($39 once)](https://www.creem.io/product/prod_NSdcURLOblF82z06rdLwE) · [PayPal / Apple Pay via Gumroad ($39 once)](https://liuxia5.gumroad.com/l/ozmrfl)
+- **Custom SOC / Fund Feed Integration ($299 one-time setup)**: Email `support@vulnpulse.asia` (`SETUP`)
 - **High-Throughput Commercial REST APIs**: [RapidAPI PulseData Suite](https://rapidapi.com/%E5%88%98%E9%91%AB/api/b2b-ecommerce-sec-ai-data-intelligence-suite)
 - **Interactive API Docs & Postman Collections**:
   - https://vulnpulse.asia/api-docs
