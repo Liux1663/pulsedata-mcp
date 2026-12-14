@@ -1,6 +1,6 @@
 # Daily Official US Security, FDA & Federal Grants Radar
 
-> Auto-synced from [VulnPulse](https://vulnpulse.asia), [RecallRadar](https://recallradar-pseo-saas.onrender.com), [InsiderPulse](https://insider.vulnpulse.asia), and [GrantPulse](https://rapidapi-6in1-gateway.onrender.com/grants/) | Latest snapshot: **2026-12-13 UTC**
+> Auto-synced from [VulnPulse](https://vulnpulse.asia), [RecallRadar](https://recallradar-pseo-saas.onrender.com), [InsiderPulse](https://insider.vulnpulse.asia), and [GrantPulse](https://rapidapi-6in1-gateway.onrender.com/grants/) | Latest snapshot: **2026-12-14 UTC**
 > Query all feeds without an API key via `pulsedata-mcp`: `pip install git+https://github.com/Liux1663/pulsedata-mcp.git`
 
 ## 1. Latest Actively Exploited US CISA KEV CVEs
